@@ -1,0 +1,20 @@
+{
+  "name": "temperatura-v2",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "vitest",
+    "convert-images": "node scripts/convert-images.js"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^8.0.0",
+    "@testing-library/user-event": "^14.0.0",
+    "vitest": "^1.0.0",
+    "sharp": "^0.32.0"
+  },
+  "vitest": {
+    "test": {
+      "environment": "jsdom"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <style>
+    .bg{fill:#071029}
+    .panel{fill:#07122a; stroke:#1e293b; rx:10}
+    .text{fill:#cfe9d9; font-family:Inter, sans-serif; font-size:13px}
+    .status{fill:#86efac}
+  </style>
+  <rect class="bg" width="100%" height="100%" />
+  <rect class="panel" x="20" y="20" width="600" height="320" />
+  <text class="text" x="40" y="60">Buscando ubicación... ✅</text>
+  <text class="text" x="40" y="90">Consultando clima... ✅</text>
+  <text class="text" x="40" y="120">Clima cargado correctamente. <tspan class="status">20.5 °C</tspan></text>
+</svg>

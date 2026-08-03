@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temperatura con Open Meteo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-container">
+    <h1>Clima con Open Meteo</h1>
+    <p>Ingresa uno o varios nombres de ciudades separados por comas para comparar el clima actual.</p>
+
+    <form id="city-form" class="city-form">
+      <label for="city-input">Ciudades</label>
+      <input type="text" id="city-input" name="city" placeholder="Ej. Madrid, Barcelona, Lima" required />
+      <button type="submit">Buscar</button>
+    </form>
+
+    <section id="result" class="result hidden">
+      <h2>Clima en <span id="city-name"></span></h2>
+      <div class="weather-card">
+        <p><strong>Temperatura:</strong> <span id="temperature"></span> °C</p>
+        <p><strong>Humedad:</strong> <span id="humidity"></span></p>
+        <p><strong>Precipitación:</strong> <span id="precipitation"></span></p>
+        <p><strong>Velocidad del viento:</strong> <span id="wind-speed"></span> km/h</p>
+        <p><strong>Dirección del viento:</strong> <span id="wind-direction"></span>°</p>
+        <p><strong>Hora:</strong> <span id="time"></span></p>
+      </div>
+    </section>
+
+    <section id="forecast" class="forecast hidden">
+      <h2>Pronóstico 5 días</h2>
+      <div id="forecast-cards" class="forecast-cards"></div>
+    </section>
+
+    <section id="compare-results" class="forecast hidden">
+      <h2>Comparativa de clima</h2>
+      <div id="compare-cards" class="forecast-cards"></div>
+    </section>
+
+    <div id="message" class="message"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

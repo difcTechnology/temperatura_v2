@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <style>
+    .box { fill:#0f172a; stroke:#7dd3fc; stroke-width:2; rx:10; }
+    .text { fill:#e2e8f0; font-family: Inter, sans-serif; font-size:14px; }
+    .arrow { stroke:#86efac; stroke-width:3; fill:none; marker-end:url(#arrowhead); }
+  </style>
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#86efac" />
+    </marker>
+  </defs>
+  <rect class="box" x="40" y="40" width="180" height="60" />
+  <text class="text" x="130" y="75" text-anchor="middle">Formulario</text>
+
+  <rect class="box" x="310" y="40" width="180" height="60" />
+  <text class="text" x="400" y="75" text-anchor="middle">Geocodificación</text>
+
+  <rect class="box" x="580" y="40" width="180" height="60" />
+  <text class="text" x="670" y="75" text-anchor="middle">API Clima</text>
+
+  <path class="arrow" d="M220 70 L310 70" />
+  <path class="arrow" d="M490 70 L580 70" />
+
+  <rect class="box" x="310" y="150" width="180" height="60" />
+  <text class="text" x="400" y="185" text-anchor="middle">Actualizar UI</text>
+
+  <path class="arrow" d="M400 100 L400 150" />
+</svg>
